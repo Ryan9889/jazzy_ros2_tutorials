@@ -1,0 +1,94 @@
+[0.000000] (-) TimerEvent: {}
+[0.000278] (ros2_fundamentals_examples) JobQueued: {'identifier': 'ros2_fundamentals_examples', 'dependencies': OrderedDict()}
+[0.000307] (ros2_fundamentals_examples) JobStarted: {'identifier': 'ros2_fundamentals_examples'}
+[0.009430] (ros2_fundamentals_examples) JobProgress: {'identifier': 'ros2_fundamentals_examples', 'progress': 'cmake'}
+[0.010804] (ros2_fundamentals_examples) Command: {'cmd': ['/usr/bin/cmake', '/home/ryan/ros2_ws/src/ros2_fundamentals_examples', '-DCMAKE_INSTALL_PREFIX=/home/ryan/ros2_ws/src/ros2_fundamentals_examples/install/ros2_fundamentals_examples'], 'cwd': '/home/ryan/ros2_ws/src/ros2_fundamentals_examples/build/ros2_fundamentals_examples', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'ryan', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ryan', 'OLDPWD': '/home/ryan', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ryan', 'NAME': 'Ryan', 'WSL_INTEROP': '/run/WSL/478_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/Siemens/Automation/SCADA-RT_V11/WinCC/Bin:/mnt/c/Program Files (x86)/Common Files/Siemens/Bin:/mnt/c/Program Files (x86)/Common Files/Siemens/CommonArchiving:/mnt/c/Program Files (x86)/Common Files/Siemens/ACE/Bin:/mnt/c/Program Files/Common Files/Siemens/Automation/Simatic OAM/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2026a/bin:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/150/DTS/Binn/:/mnt/c/Program Files (x86)/Siemens/Automation/SCADA-RT_V11/WinCC/Interfaces:/mnt/c/Program Files (x86)/Common Files/Siemens/:/mnt/c/Program Files (x86)/Common Files/Siemens/Interfaces:/mnt/c/Program Files (x86)/Common Files/Siemens/ACE/Interfaces:/mnt/c/Program Files (x86)/dotnet/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/nyanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/nyanl/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/nyanl/AppData/Roaming/npm:/mnt/c/Users/nyanl/AppData/Local/Programs/Antigravity IDE/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/ryan/ros2_ws/src/ros2_fundamentals_examples/build/ros2_fundamentals_examples', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': ''}), 'shell': False}
+[0.099099] (-) TimerEvent: {}
+[0.177344] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.199335] (-) TimerEvent: {}
+[0.299595] (-) TimerEvent: {}
+[0.399859] (-) TimerEvent: {}
+[0.500108] (-) TimerEvent: {}
+[0.600371] (-) TimerEvent: {}
+[0.700721] (-) TimerEvent: {}
+[0.800972] (-) TimerEvent: {}
+[0.866205] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.901062] (-) TimerEvent: {}
+[1.001317] (-) TimerEvent: {}
+[1.101571] (-) TimerEvent: {}
+[1.201804] (-) TimerEvent: {}
+[1.302099] (-) TimerEvent: {}
+[1.382748] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.402187] (-) TimerEvent: {}
+[1.502430] (-) TimerEvent: {}
+[1.602736] (-) TimerEvent: {}
+[1.613120] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.619279] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.621725] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.622347] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.702830] (-) TimerEvent: {}
+[1.725579] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.802986] (-) TimerEvent: {}
+[1.903225] (-) TimerEvent: {}
+[1.929080] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.935186] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.935355] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.935691] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.949507] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[2.003475] (-) TimerEvent: {}
+[2.053653] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.103607] (-) TimerEvent: {}
+[2.153436] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[2.203747] (-) TimerEvent: {}
+[2.304086] (-) TimerEvent: {}
+[2.404481] (-) TimerEvent: {}
+[2.435365] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.452303] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.473658] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.494580] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.504674] (-) TimerEvent: {}
+[2.576473] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.580444] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.604765] (-) TimerEvent: {}
+[2.655025] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.704895] (-) TimerEvent: {}
+[2.805147] (-) TimerEvent: {}
+[2.808898] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.896298] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.905238] (-) TimerEvent: {}
+[3.005486] (-) TimerEvent: {}
+[3.105729] (-) TimerEvent: {}
+[3.113440] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[3.115877] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[3.205940] (-) TimerEvent: {}
+[3.207081] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[3.301280] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.301573] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/ryan/ros2_ws/src/ros2_fundamentals_examples/include\n'}
+[3.301640] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.302756] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.302827] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[3.304355] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.305739] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.306006] (-) TimerEvent: {}
+[3.309528] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.309656] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.311143] (ros2_fundamentals_examples) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.314381] (ros2_fundamentals_examples) StdoutLine: {'line': b'-- Configuring done (3.3s)\n'}
+[3.321936] (ros2_fundamentals_examples) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:27 (add_executable):\n'}
+[3.322055] (ros2_fundamentals_examples) StderrLine: {'line': b'  Cannot find source file:\n'}
+[3.322096] (ros2_fundamentals_examples) StderrLine: {'line': b'\n'}
+[3.322130] (ros2_fundamentals_examples) StderrLine: {'line': b'    src/cpp_minimal_subscriber.cpp\n'}
+[3.322161] (ros2_fundamentals_examples) StderrLine: {'line': b'\n'}
+[3.322193] (ros2_fundamentals_examples) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm\n'}
+[3.322225] (ros2_fundamentals_examples) StderrLine: {'line': b'  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90\n'}
+[3.322255] (ros2_fundamentals_examples) StderrLine: {'line': b'  .f95 .f03 .hip .ispc\n'}
+[3.322284] (ros2_fundamentals_examples) StderrLine: {'line': b'\n'}
+[3.322313] (ros2_fundamentals_examples) StderrLine: {'line': b'\x1b[0m\n'}
+[3.322343] (ros2_fundamentals_examples) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:27 (add_executable):\n'}
+[3.322399] (ros2_fundamentals_examples) StderrLine: {'line': b'  No SOURCES given to target: minimal_cpp_subscriber\n'}
+[3.322432] (ros2_fundamentals_examples) StderrLine: {'line': b'\n'}
+[3.322469] (ros2_fundamentals_examples) StderrLine: {'line': b'\x1b[0m\n'}
+[3.322503] (ros2_fundamentals_examples) StderrLine: {'line': b'\x1b[0mCMake Generate step failed.  Build files cannot be regenerated correctly.\x1b[0m\n'}
+[3.326173] (ros2_fundamentals_examples) CommandEnded: {'returncode': 1}
+[3.351764] (ros2_fundamentals_examples) JobEnded: {'identifier': 'ros2_fundamentals_examples', 'rc': 1}
+[3.362302] (-) EventReactorShutdown: {}
